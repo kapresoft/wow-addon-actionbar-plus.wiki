@@ -26,7 +26,7 @@ Right-clicking on the actionbar header will open the configuration for that acti
 ![abp-config-bar5](https://user-images.githubusercontent.com/1599306/163489992-3c1124d7-6700-4882-9bca-2366d24d039c.png)
 
 ### 3. Profiles
-_ActionbarPlus_ utilizes Ace3 libraries so it is easy to manage profiles for each character. In the ActionbarPlus options, the profiles tab is available.  This is a standard Profiles UI used by many addons.
+_ActionbarPlus_ utilizes [Ace3](https://www.wowace.com/projects/ace3/pages/ace-config-3-0-options-tables) libraries so it is easy to manage profiles for each character. In the _ActionbarPlus_ options, the profiles tab is available.  This is a standard Profiles UI used by many addons.
 
 ![abp-config-profiles](https://user-images.githubusercontent.com/1599306/163490368-0939300b-3a2b-4607-b3b6-ae611361c9fc.png)
 
