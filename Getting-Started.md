@@ -1,12 +1,12 @@
-## Installation
+## 1. Installation
 1. Install ActionbarPlus World of Warcraft Add-On via Curseforge app or manually download from https://www.curseforge.com/wow/addons/actionbarplus/files
 1. Launch (Or Reload) World of Warcraft and you should have 3 initial windows on the top left of the screen
 
-## Basics
+## 2. Basics
 ### ActionbarPlus Options
 There are two ways to open the options window
 
-#### 1. Command Line
+#### Command Line
 
 Type the following to open the configuration.
 
@@ -16,7 +16,7 @@ The **General** tab should be selected as shown on the photo below
 
 ![abp-config-general](https://user-images.githubusercontent.com/1599306/163489789-0da08ddf-fe0c-42a7-bb11-22e2d1b8bcc0.png)
 
-#### 2. Right-click on the drag header of an actionbar set
+#### Right-click on the drag header of an actionbar set
 When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI" as shown on Item #2 on the photo.
 
 ![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
@@ -25,5 +25,9 @@ Right-clicking on the actionbar header will open the configuration for that acti
 
 ![abp-config-bar5](https://user-images.githubusercontent.com/1599306/163489992-3c1124d7-6700-4882-9bca-2366d24d039c.png)
 
+### 3. Profiles
+_ActionbarPlus_ utilizes Ace3 libraries so it is easy to manage profiles for each character. In the ActionbarPlus options, the profiles tab is available.  This is a standard Profiles UI used by many addons.
+
+![abp-config-profiles](https://user-images.githubusercontent.com/1599306/163490368-0939300b-3a2b-4607-b3b6-ae611361c9fc.png)
 
 
