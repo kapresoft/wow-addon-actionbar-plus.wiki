@@ -3,14 +3,14 @@
 
 ## Controls the ability to move the actionbar group frame
 
-This new UI option will allow the player the ability to control whether the actionbar can be locked in place.  When the actionbar is in a locked state, the frame handle will be hidden (see #1 on image below).
+This new UI option will allow the player the ability to control whether the actionbar can be locked in place.  When the actionbar is in a locked state, the frame handle will be hidden (see #1 on image below). Note that the individual action items are still unlocked. Only the actionbar frame is locked in this option.
 
 
 ![bar-1-config](https://user-images.githubusercontent.com/42391379/180890848-9279efe4-e6fc-456e-9ac2-ab70f79e5fcc.png)
 
 
-## UI Option
-The available options are "No", "Always" and "In-Combat"
+## New UI Option
+The available options are "No", "Always" and "In-Combat".
 
 **Options**
 - No: not locked
