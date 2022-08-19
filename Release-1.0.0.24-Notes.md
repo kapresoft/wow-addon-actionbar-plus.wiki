@@ -3,13 +3,16 @@
 * Note that ActionbarPlus is also available for the new WOTLK PTR version (since 1.0.0.23)
 
 ## What's new
-1. New **addon/ActionbarPus** tab on the World of Warcraft **Keybinding** interface
+### 1. New "addon/ActionbarPus" tab on the World of Warcraft **Keybinding** interface
 
-![6-keybinding-ui](https://user-images.githubusercontent.com/42391379/185719877-d267a6fa-282b-4f72-98a0-f00cd57f705c.png)
+<img width="800" alt="keybinding-ui" src="https://user-images.githubusercontent.com/42391379/185720510-90f09053-aa64-4b43-ae4f-0e78afcc3b35.png">
 
+### 2. New ActionbarPlus Options
+  * Show button index number (see #2 on the photo below)
+  * Show keybind text (see item #3 on the photo below)
 
-1. New Option to show button index number
-1. New option to show keybind text
-1. Keybind text (if any) will be included in the tooltip
+<img width="800" alt="new-options" src="https://user-images.githubusercontent.com/42391379/185720410-e94e4acc-f83a-4f09-8951-cc2199c0b533.png">
+
+### 3. Keybind text (if any) will be included in the tooltip
 
 
