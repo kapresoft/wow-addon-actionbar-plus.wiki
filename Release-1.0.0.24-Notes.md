@@ -4,6 +4,7 @@
 
 ## What's new
 ### 1. New "addon/ActionbarPus" tab on the World of Warcraft **Keybinding** interface
+* See #1 on the photo below
 
 <img width="800" alt="keybinding-ui" src="https://user-images.githubusercontent.com/42391379/185720510-90f09053-aa64-4b43-ae4f-0e78afcc3b35.png">
 
