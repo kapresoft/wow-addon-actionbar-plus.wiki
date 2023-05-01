@@ -33,8 +33,9 @@ _ActionbarPlus_ utilizes [Ace3](https://www.wowace.com/projects/ace3/pages/ace-c
 ![abp-config-profiles](https://user-images.githubusercontent.com/1599306/163490368-0939300b-3a2b-4607-b3b6-ae611361c9fc.png)
 
 ![pixel-line](https://user-images.githubusercontent.com/1599306/209889339-93a737d8-90b1-4ddc-bfce-0267ce490776.png)
-![5px-transparent](https://user-images.githubusercontent.com/1599306/235504011-a4db34c3-09af-4511-9a37-8e5156985f39.png)
+![1px-transparent](https://user-images.githubusercontent.com/1599306/235505976-b51c9eed-c947-4bf1-80c6-81e16423bff7.png)
 ![2px-transparent](https://user-images.githubusercontent.com/1599306/235505008-40c16c0d-ecbc-4b61-89bc-26d71bb19c8c.png)
+![5px-transparent](https://user-images.githubusercontent.com/1599306/235504011-a4db34c3-09af-4511-9a37-8e5156985f39.png)
 
 
 
