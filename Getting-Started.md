@@ -18,9 +18,10 @@ The **General** tab should be selected as shown on the photo below
 
 #### B. Left-Click on the drag header of an actionbar set to MOVE the actionbar
 When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
+See (1) on the image below.
 
 #### C. Right-click on the drag header of an actionbar set to open the configuration
-When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI" as shown on Item #2 on the photo.
+When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI" as shown on (2) on the image below.
 
 ![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
 
