@@ -14,6 +14,7 @@ Type the following to open the configuration.
 
 The **General** tab should be selected as shown on the photo below
 
+**Figure 1.**  ActionbarPlus Configuration Panel
 ![abp-config-general](https://user-images.githubusercontent.com/1599306/163489789-0da08ddf-fe0c-42a7-bb11-22e2d1b8bcc0.png)
 
 #### B. Left-Click on the drag header of an actionbar set to MOVE the actionbar
@@ -23,6 +24,7 @@ See (1) on the image below.
 #### C. Right-click on the drag header of an actionbar set to open the configuration
 When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI" as shown on (2) on the image below.
 
+**Figure 2.**  Actionbar Set with Drag Header Panel Showing on Mouse-Over
 ![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
 
 Right-clicking on the actionbar header will open the configuration for that actionbar. In this example, the **Action Bar #5** tab should be selected as shown on the image below.
