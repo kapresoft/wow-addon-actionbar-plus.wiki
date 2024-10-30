@@ -16,7 +16,7 @@ The **General** tab should be selected as shown on the photo below
 
 ![abp-config-general](https://user-images.githubusercontent.com/1599306/163489789-0da08ddf-fe0c-42a7-bb11-22e2d1b8bcc0.png)
 
-#### B. Left on the drag header of an actionbar set to MOVE the actionbar
+#### B. Left-Click on the drag header of an actionbar set to MOVE the actionbar
 When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
 
 #### C. Right-click on the drag header of an actionbar set to open the configuration
