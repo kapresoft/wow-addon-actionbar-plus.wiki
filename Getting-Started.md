@@ -2,6 +2,15 @@
 1. Install ActionbarPlus World of Warcraft Add-On via Curseforge app or manually download from https://www.curseforge.com/wow/addons/actionbarplus/files
 1. Launch (Or Reload) World of Warcraft and you should have 3 initial windows on the top left of the screen
 
+## 2. Moving the ActionbarPlus Action Set
+
+#### A. Left-Click on the drag header of an actionbar set to MOVE the actionbar
+When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
+See (1) on the figure below.
+
+**Figure 1.**  Actionbar Set with Drag Header Panel Showing on Mouse-Over
+![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
+
 ## 2. Basics
 ### ActionbarPlus Options
 There are two ways to open the options window: Command-Line or Right-clicking the header frame.
@@ -14,18 +23,9 @@ Type the following to open the configuration.
 
 The **General** tab should be selected as shown on the photo below
 
-**Figure 1.**  ActionbarPlus Configuration Panel
-![abp-config-general](https://user-images.githubusercontent.com/1599306/163489789-0da08ddf-fe0c-42a7-bb11-22e2d1b8bcc0.png)
 
-#### B. Left-Click on the drag header of an actionbar set to MOVE the actionbar
-When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
-See (1) on **Figure 2** below.
-
-#### C. Right-click on the drag header of an actionbar set to open the configuration
-When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI" as shown on (2) on the figure below.
-
-**Figure 2.**  Actionbar Set with Drag Header Panel Showing on Mouse-Over
-![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
+#### B. Right-click on the drag header of an actionbar set to open the configuration
+When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI". See  (2) on **Figure 1**.
 
 Right-clicking on the actionbar header will open the configuration for that actionbar. In this example, the **Action Bar #5** tab should be selected as shown on the image below.
 
