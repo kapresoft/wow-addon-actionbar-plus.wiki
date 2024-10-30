@@ -5,12 +5,14 @@
 ## 2. Moving the ActionbarPlus Action Set
 
 Initially the drag panel is hidden.
+
 When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
 See (1) on the figure below.
 
 Also see **ActionbarPlus Options** on the next section on how to configure the drag panel visibility behavior.
 
 **Figure 1.**  Actionbar Set with Drag Header Panel Showing on Mouse-Over
+
 ![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
 
 ## 2. Basics
@@ -30,6 +32,8 @@ The **General** tab should be selected as shown on the photo below
 When putting your mouse over the actionbar header (Item #1 on the photo), a popup text will show "Right-click to open the config UI". See  (2) on **Figure 1**.
 
 Right-clicking on the actionbar header will open the configuration for that actionbar. In this example, the **Action Bar #5** tab should be selected as shown on the image below.
+
+**Figure 2.**  ActionbarPlus Options Panel
 
 ![abp-config-bar5](https://user-images.githubusercontent.com/1599306/163489992-3c1124d7-6700-4882-9bca-2366d24d039c.png)
 
