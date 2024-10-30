@@ -4,9 +4,11 @@
 
 ## 2. Moving the ActionbarPlus Action Set
 
-#### A. Left-Click on the drag header of an actionbar set to MOVE the actionbar
+Initially the drag panel is hidden.
 When the mouse is just above the action buttons, the actionbar drag header will appear. LEFT-CLICK to move the actionbar set.
 See (1) on the figure below.
+
+Also see **ActionbarPlus Options** on the next section on how to configure the drag panel visibility behavior.
 
 **Figure 1.**  Actionbar Set with Drag Header Panel Showing on Mouse-Over
 ![bar-1-config](https://user-images.githubusercontent.com/1599306/163489531-025abeda-5f82-4e2a-a8e9-4d7f757fb08e.png)
